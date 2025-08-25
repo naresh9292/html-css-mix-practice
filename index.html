@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Dropdown : simple dropdown</h1>
+    <label for="Fruits">Choose a fruit:</label>
+    <select name="Fruits" id="Fruits">
+        <option value="Apple">Apple</option>
+        <option value="Banana">Banana</option>
+        <option value="Chikku">Chikku</option>
+        <option value="Papaya">Papaya</option>
+        <option value="Orange">Orange</option>
+    </select><br><br>
+
+    <h1>Dropdown : optgroup dropdown</h1>
+    <label for="Fruits">Choose a fruit:</label>
+    <select name="Fruits" id="Fruits">
+        <optgroup label="All season">
+             <option value="Apple">Apple</option>
+             <option value="Banana">Banana</option>
+        </optgroup>
+        <optgroup label="All Time">
+             <option value="Apple">Apple</option>
+             <option value="Banana">Banana</option>
+             <option value="Chikku">Chikku</option>
+             <option value="Papaya">Papaya</option>
+             <option value="Orange">Orange</option>
+        </optgroup>
+    </select>
+      <h1>Dropdown : clickable dropdown</h1>
+      <div class="dropdown">
+  <button onclick="myFunction()" class="dropbtn">Dropdown</button>
+  <div id="myDropdown" class="dropdown-content">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div><br><br>
+<h1>Create a Table</h1>
+<table>
+    <tr>
+        <th>Roll No</th>
+        <th>Employee No</th>
+        <th>Pf No</th>
+        <th>Code</th>
+        <th>Name</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>1001</td>
+        <td>10111213</td>
+        <td>A</td>
+        <td>Amit Kumar</td>
+    </tr>
+     <tr>
+        <td>102</td>
+        <td>1002</td>
+        <td>10111213</td>
+        <td>B</td>
+        <td>Bablu Kumar</td>
+    </tr>
+     <tr>
+        <td>103</td>
+        <td>1003</td>
+        <td>10111214</td>
+        <td>C</td>
+        <td>Chandan Kumar</td>
+    </tr>
+     <tr>
+        <td>104</td>
+        <td>1004</td>
+        <td>10111215</td>
+        <td>D</td>
+        <td>Deepak Kumar</td>
+    </tr>
+</table><br><br>
+<h1>Create a form</h1><br>
+<form>
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" value="Naresh">
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" value="Saini"><br><br><br>
+    <label for="email">Enter Your Email:</label>
+    <input type="email" id="email" name="email" value="abcd@gmail.com"><br><br><br>
+    <label for="dob">Enter Your DOB:</label>
+    <input type="date" id="dob" name="dob" value="06/03/1992"><br><br>
+    <label for="msg">Write Something:</label>
+    <textarea id="msg" name="msg" rows="2" cols="10"></textarea><br><br>
+    <input type="submit" value="SUBMIT">
+
+
+</form><br>
+<h2>vertical navigation bar</h2>
+<ul id="three">
+    <li class="ten93"><a class="active" href="#">Home</a></li>
+    <li class="ten93"><a href="#">News</a></li>
+    <li class="ten93"><a href="#">Contact</a></li>
+    <li class="ten93"><a href="#">About</a></li>
+  </ul>
+
+  <h2>vertical navigation bar fixed left</h2>
+<ul id="four">
+    <li class="ten93"><a class="active" href="#">Home</a></li>
+    <li class="ten93"><a href="#">News</a></li>
+    <li class="ten93"><a href="#">Contact</a></li>
+    <li class="ten93"><a href="#">About</a></li>
+  </ul>
+  <div style="margin-left:25%;padding:1px 16px;height:1000px;">
+  <h2>Fixed Full-height Side Nav</h2>
+  <h3>Try to scroll this area, and see how the sidenav sticks to the page</h3>
+  <p>Notice that this div element has a left margin of 25%. This is because the side navigation is set to 25% width. If you remove the margin, the sidenav will overlay/sit on top of this div.</p>
+  <p>Also notice that we have set overflow:auto to sidenav. This will add a scrollbar when the sidenav is too long (for example if it has over 50 links inside of it).</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+  <p>Some text..</p>
+</div><br>
+<h2>horizontal navigation bar</h2>
+<ul id="five">
+    <li class="h-one"><a href="#">Home</a></li>
+    <li class="h-one"><a href="#">News</a></li>
+    <li class="h-one"><a href="#">Contact</a></li>
+    <li class="h-one"><a href="#">About</a></li>
+</ul>
+<h2>horizontal navigation bar</h2>
+<ul id="six">
+    <li class="h-two"><a href="#">Home</a></li>
+    <li class="h-two"><a href="#">News</a></li>
+    <li class="h-two"><a href="#">Contact</a></li>
+    <li class="h-two"><a href="#">About</a></li>
+</ul>
+
+<h2>horizontal navigation bar</h2>
+<ul id="seven">
+    <li class="h-three"><a class="a-one" href="#">Home</a></li>
+    <li class="h-three"><a href="#">News</a></li>
+    <li class="h-three"><a href="#">Contact</a></li>
+    <li class="h-three"><a href="#">About</a></li>
+</ul>
+<h2>dropdown</h2>
+<div class="dropdown1">
+    <span>dropdown menu</span>
+    <div class="dropdown-container1">
+        <p>Hello World!</p>
+    </div>
+</div><br>
+<h2>dropdown menu</h2>
+<div class="dropdown2">
+    <button class="dropbtn">Dropdown Menu</button>
+    <div class="dropdown-content2">
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+    </div>
+</div><br>
+<h2>dropdown navigation bar</h2>
+<ul class="ul-one">
+    <li class="li-one"><a href="#">Home</a></li>
+    <li class="li-one"><a href="#">News</a></li>
+    <li class="dropdown3 li-one">
+        <a href="#" class="dropbtn1">Dropdown</a>
+         <div class="dropdown-content3">
+        <a href="#">Link 1</a>
+        <a href="#">Link 2</a>
+        <a href="#">Link 3</a>
+    </div>
+    </li>
+</ul><br>
+<h2>html form using css</h2>
+<div class="f-one">
+    <form>
+        <label for="fname">First Name</label>
+        <input class="i-one" type="text" id="fname" name="fname" placeholder="Your first name..">
+
+        <label for="lname">Last Name</label>
+        <input class="i-one" type="text" id="lname" name="lname" placeholder="Your last name">
+
+        <label for="country">Country</label>
+        <select class="i-one" id="country" name="country">
+            <option value="India">India</option>
+            <option value="China">China</option>
+            <option value="Japan">Japan</option>
+        </select>
+        <input class="sub" type="submit" value="Submit">
+    </form>
+</div>
+
+
+      <script src="app.js"></script>
+</body>
+</html>
